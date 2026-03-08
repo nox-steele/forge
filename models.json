@@ -1,0 +1,52 @@
+{
+  "providers": {
+    "nvidia-nim": {
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "apiKey": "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",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "moonshotai/kimi-k2.5",
+          "name": "Kimi K2.5",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 200000,
+          "maxTokens": 8192
+        }
+      ]
+    },
+    "minimax": {
+      "baseUrl": "https://api.minimax.io/v1",
+      "apiKey": "sk-cp-68DJRqJHQ7AWzgG9BEC4UGWYOb5joFNubzbEYMBbStZYJoJ3sKLlu0WghWbmmJXPz8PygyZDreZJCnUaeYAIitQVeG6iruYOPtFsRNhI958ISTXMlPUcjLY",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "MiniMax-M2.5",
+          "name": "MiniMax M2.5",
+          "api": "openai-completions",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": 8192
+        }
+      ]
+    }
+  }
+}
