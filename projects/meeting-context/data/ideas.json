@@ -1,0 +1,11 @@
+{
+  "ideas": [
+    {
+      "id": "meeting-context-1",
+      "title": "Context-Aware Meeting Notes",
+      "status": "backlog",
+      "created": "2026-03-22",
+      "description": "AI meeting assistant that connects to email, calendar, CRM, project tools → provides real-time context + post-meeting synthesis"
+    }
+  ]
+}

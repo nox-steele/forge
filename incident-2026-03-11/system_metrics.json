@@ -1,0 +1,51 @@
+{
+  "database": {
+    "connection_pool": {
+      "max_size": 20,
+      "active_connections": 20,
+      "idle_connections": 0,
+      "pending_requests": 45
+    },
+    "slow_queries": [
+      {
+        "query": "SELECT * FROM users WHERE id = $1",
+        "avg_execution_time_ms": 45823,
+        "count": 156
+      },
+      {
+        "query": "SELECT * FROM orders WHERE user_id = $1 ORDER BY created_at DESC",
+        "avg_execution_time_ms": 38291,
+        "count": 89
+      }
+    ]
+  },
+  "services": {
+    "user-service": {
+      "memory_usage_mb": 1843,
+      "cpu_usage_percent": 78,
+      "active_requests": 234,
+      "error_rate": 0.35
+    },
+    "order-service": {
+      "memory_usage_mb": 1256,
+      "cpu_usage_percent": 65,
+      "active_requests": 189,
+      "error_rate": 0.28
+    },
+    "api-gateway": {
+      "memory_usage_mb": 512,
+      "cpu_usage_percent": 45,
+      "active_requests": 423,
+      "error_rate": 0.42,
+      "timeout_threshold_ms": 30000
+    }
+  },
+  "recent_deployment": {
+    "timestamp": "2026-03-10 23:00:00",
+    "services": ["user-service", "order-service"],
+    "changes": [
+      "Added new user profile fields",
+      "Updated order query logic"
+    ]
+  }
+}
